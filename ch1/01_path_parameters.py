@@ -1,7 +1,6 @@
 """
 Path parameters Example
 
-fastapi dev ch13/01_path_parameters.py
 """
 
 from fastapi import FastAPI
